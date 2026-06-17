@@ -1,0 +1,5 @@
+The analysis showed that factors such as house area, number of bathrooms, number of stories, parking availability, and air conditioning had the strongest influence on house prices. These features contributed significantly to predicting property values, although their impact may vary across different properties.
+
+When comparing the machine learning models, Linear Regression outperformed the Random Forest Regressor, achieving an R² score of approximately 0.65. This indicates that the model was able to explain around 65% of the variation in house prices. An interesting finding was that relatively simple factors, such as the availability of air conditioning and the furnishing status of a house, also had a noticeable effect on property values.
+
+The analysis further revealed a strong positive relationship between house area and price, confirming that larger properties generally tend to be more expensive. Based on these findings, real estate businesses should focus on highlighting property size and key amenities in their marketing strategies, as these factors play an important role in pricing and buyer decision-making.
